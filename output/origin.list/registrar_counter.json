@@ -6,21 +6,19 @@
         "Name.com, Inc.": 2,
         "NameCheap, Inc.": 38,
         "Namecheap": 2,
-        "Spaceship, Inc.": 2,
         "URL Solutions Inc.": 4,
         "URL Solutions, Inc.": 22,
-        "total": 78
+        "total": 76
     },
     "percentage": {
-        "Dynadot Inc": 2.5641025641025643,
-        "Gandi SAS": 2.5641025641025643,
-        "Gransy s.r.o.": 5.128205128205129,
-        "Name.com, Inc.": 2.5641025641025643,
-        "NameCheap, Inc.": 48.717948717948715,
-        "Namecheap": 2.5641025641025643,
-        "Spaceship, Inc.": 2.5641025641025643,
-        "URL Solutions Inc.": 5.128205128205129,
-        "URL Solutions, Inc.": 28.205128205128204,
+        "Dynadot Inc": 2.6315789473684212,
+        "Gandi SAS": 2.6315789473684212,
+        "Gransy s.r.o.": 5.2631578947368425,
+        "Name.com, Inc.": 2.6315789473684212,
+        "NameCheap, Inc.": 50.0,
+        "Namecheap": 2.6315789473684212,
+        "URL Solutions Inc.": 5.2631578947368425,
+        "URL Solutions, Inc.": 28.94736842105263,
         "total": 100.0
     }
 }
